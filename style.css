@@ -144,7 +144,7 @@ main {
 }
 .left_btn1
 {
-    width: 14px;
+    width: 18px;
     height: 14px;
     font-size: 0.8rem;
     align-items: center;
@@ -154,8 +154,8 @@ main {
 }
 .left_btn2
 {
-    width: 14px;
-    height: 14px;
+    width: 18px;
+    height: 15px;
     margin-top: -25px;
     align-items: center;
     border: #FDFCFC;
@@ -210,8 +210,8 @@ main {
 .btn1{
     margin-left: 88px; 
     position: relative; 
-    height: 20px; 
-    width:20px;
+    height: 18px; 
+    width: 22px;
     font-size: 0.8rem;
     align-items: center;
     justify-content: center;
@@ -219,8 +219,8 @@ main {
 .btn2{
     margin-left: 67px; 
     position: relative; 
-    height: 20px; 
-    width:20px;
+    height: 18px; 
+    width: 22px;
     font-size: 0.8rem;
     align-items: center;
     justify-content: center;
@@ -228,8 +228,8 @@ main {
 .btn3{
     margin-left: 50px; 
     position: relative; 
-    height: 20px; 
-    width:20px;
+    height: 18px; 
+    width:22px;
     font-size: 0.8rem;
     align-items: center;
     justify-content: center;
@@ -237,8 +237,8 @@ main {
 .btn4{
     margin-left: 50px; 
     position: relative; 
-    height: 20px; 
-    width:20px;
+    height: 18px; 
+    width: 22px;
     font-size: 0.8rem;
     align-items: center;
     justify-content: center;
@@ -246,11 +246,14 @@ main {
 .btn5{
     margin-left: 55px; 
     position: relative; 
-    height: 20px; 
-    width:20px;
+    height: 18px; 
+    width: 22px;
     font-size: 0.8rem;
     align-items: center;
     justify-content: center;
+}
+@media(max-width){
+
 }
 
 
